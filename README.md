@@ -13,8 +13,6 @@
 
 
 ### ✨ AI
-- 🤹 [agent-skills](https://github.com/JLSteenwyk/agent-skills) - a collection of skills for agents
-- 🦬 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model for GO-conditioned protein sequence generation
 - 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents (in progress)
 - 📰 [biotech_business_weekly](https://github.com/JLSteenwyk/biotech_business_weekly) - automated scraping for biotech business news
 - 🧠 [bioai_newsletter](https://github.com/JLSteenwyk/bioai_newsletter) - automated scraping for news at the intersection of biology and AI
@@ -34,4 +32,3 @@
 
 ## Connect
 📬 [jlsteenwyk [at] gmail.com](https://jlsteenwyk.com/contact.html) • 🐦 [@JLSteenwyk](https://twitter.com/JLSteenwyk) • 🦋 [@jlsteenwyk.bsky.social](https://bsky.app/profile/jlsteenwyk.bsky.social) • 📝 [genomely.substack.com](https://genomely.substack.com)
-
