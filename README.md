@@ -4,12 +4,12 @@
 
 ### 🧬 Bio
 
-- ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - a multiple sequence alignment-trimming algorithm for phylogenomics
-- 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - toolkit for processing/analyzing MSAs and phylogenies
-- 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - a versatile toolkit for processing and analyzing diverse types of sequence data
-- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - a broadly applicable tool for automated gene identification and retrieval
-- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - identify single-copy orthologs from large gene families via tree splitting and pruning
-- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - inference of ortholog groups using hidden Markov models
+- ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics
+- 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies
+- 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - processe and analyze diverse types of sequence data
+- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - automated gene identification and retrieval
+- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from large gene families
+- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - ortholog group inference using hidden Markov models
 
 
 ### ✨ AI
