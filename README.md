@@ -28,8 +28,8 @@
 
 
 ### 🎨 Colorblind-friendly Data Visualization 
-- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions for publication-quality scientific figures
-- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - publication-quality themes and colorblind-friendly palettes for seaborn and matplotlib
+- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions
+- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib
 
 
 ## Connect
