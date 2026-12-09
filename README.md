@@ -18,6 +18,7 @@
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
 - 📰 [biotech_business_weekly](https://github.com/JLSteenwyk/biotech_business_weekly) - automated scraping for biotech business news
 - 🧠 [bioai_newsletter](https://github.com/JLSteenwyk/bioai_newsletter) - automated scraping for news at the intersection of biology and AI
+- 🧪 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model based on nanochat
 
 
 ### 👻 For fun
@@ -26,6 +27,7 @@
 - 🌶️ [terminal-color-schemes](https://github.com/JLSteenwyk/terminal-color-schemes) - spice up your terminal aesthetic
 - 🖨️ [3d printing](https://github.com/JLSteenwyk/3d-printing) - misc 3d printing projects
 - 🌆 [gh-skyline-python](https://github.com/JLSteenwyk/gh-skyline-python) - a Python implementation of gh-skyline
+- 🐾 [AsciiPal](https://github.com/JLSteenwyk/asciipal) - an ASCII desktop pet that reacts to your keyboard and mouse activity
 
 
 ### 🎨 Colorblind-friendly Data Visualization 
