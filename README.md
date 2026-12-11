@@ -7,9 +7,9 @@
 - ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics
 - 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies
 - 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - process and analyze diverse types of sequence data
-- 🗂️ [GOKIT](https://github.com/JLSteenwyk/gokit) - GO enrichment analysis from the command line
-- 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - accurate protein sequence clustering
-- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - automated gene identification and retrieval
+- 🗂️ [GOKIT](https://github.com/JLSteenwyk/gokit) - GO enrichment analysis and plotting
+- 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - protein sequence clustering
+- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval
 - 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from large gene families
 - 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - ortholog group inference using hidden Markov models
 
