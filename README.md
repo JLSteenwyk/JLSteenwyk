@@ -10,8 +10,8 @@
 - 🗂️ [GOKIT](https://github.com/JLSteenwyk/gokit) - GO enrichment analysis and plotting
 - 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - protein sequence clustering
 - 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval
-- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from large gene families
-- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - ortholog group inference using hidden Markov models
+- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from multi-copy gene families
+- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - orthogroup inference using hidden Markov models
 
 
 ### ✨ AI
