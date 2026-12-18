@@ -15,8 +15,9 @@
 
 
 ### ✨ AI
-- 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
+- [scientific visualization skills](https://github.com/JLSteenwyk/scientific-visualization-skills)
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
+- 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
 - 📰 [biotech_business_weekly](https://github.com/JLSteenwyk/biotech_business_weekly) - automated scraping for biotech business news
 - 🧠 [bioai_newsletter](https://github.com/JLSteenwyk/bioai_newsletter) - automated scraping for news at the intersection of biology and AI
 - 🧪 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model based on nanochat
