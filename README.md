@@ -15,7 +15,7 @@
 
 
 ### ✨ AI
-- 🖼️ [scientific-visualization-skills](https://github.com/JLSteenwyk/scientific-visualization-skills) - AI skills for creating scientific figures, illustrations, and graphical abstracts
+- 🖼️ [Iris](https://github.com/JLSteenwyk/iris) - AI skills for creating scientific figures, illustrations, and graphical abstracts
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
 - 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
 - 📰 [biotech_business_weekly](https://github.com/JLSteenwyk/biotech_business_weekly) - automated scraping for biotech business news
