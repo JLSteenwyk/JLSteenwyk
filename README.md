@@ -31,9 +31,7 @@
 - 🖨️ [3d printing](https://github.com/JLSteenwyk/3d-printing) - misc 3d printing projects
 - 🌆 [gh-skyline-python](https://github.com/JLSteenwyk/gh-skyline-python) - a Python implementation of gh-skyline
 - 🐾 [AsciiPal](https://github.com/JLSteenwyk/asciipal) - an ASCII desktop pet that reacts to your keyboard and mouse activity
-
-
-### 🎨 Colorblind-friendly Data Visualization 
+#### 🎨 Colorblind-friendly Data Visualization 
 - 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions
 - 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib
 
