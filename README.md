@@ -25,15 +25,14 @@
 
 
 ### 👻 For fun
+- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions
+- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib
 - 👁️ [cyclops](https://github.com/JLSteenwyk/cyclops) - a focus app that blurs everything except the selected window
 - 📍 [whereami-shell](https://github.com/JLSteenwyk/whereami-shell) - shows which machine you're on in your shell prompt
 - 🌶️ [terminal-color-schemes](https://github.com/JLSteenwyk/terminal-color-schemes) - spice up your terminal aesthetic
 - 🖨️ [3d printing](https://github.com/JLSteenwyk/3d-printing) - misc 3d printing projects
 - 🌆 [gh-skyline-python](https://github.com/JLSteenwyk/gh-skyline-python) - a Python implementation of gh-skyline
 - 🐾 [AsciiPal](https://github.com/JLSteenwyk/asciipal) - an ASCII desktop pet that reacts to your keyboard and mouse activity
-#### 🎨 Colorblind-friendly Data Visualization 
-- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions
-- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib
 
 
 ## Connect
