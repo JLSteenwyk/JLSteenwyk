@@ -4,14 +4,14 @@
 
 ### 🧬 Bio
 
-- ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics
-- 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies
-- 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - process and analyze diverse types of sequence data
+- ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics · [*PLOS Biology, 2020*](https://doi.org/10.1371/journal.pbio.3001007)
+- 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies · [*Bioinformatics, 2021*](https://doi.org/10.1093/bioinformatics/btab096)
+- 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - process and analyze diverse types of sequence data · [*Genetics, 2022*](https://doi.org/10.1093/genetics/iyac079)
 - 🗂️ [GOKIT](https://github.com/JLSteenwyk/gokit) - GO enrichment analysis and plotting
 - 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - protein sequence clustering
-- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval
-- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from multi-copy gene families
-- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - orthogroup inference using hidden Markov models
+- 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval · [*G3, 2021*](https://doi.org/10.1093/g3journal/jkab250)
+- 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from multi-copy gene families · [*PLOS Biology, 2022*](https://doi.org/10.1371/journal.pbio.3001827)
+- 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - orthogroup inference using hidden Markov models · [*bioRxiv, 2024*](https://doi.org/10.1101/2024.12.07.627370)
 
 
 ### ✨ AI
@@ -26,8 +26,8 @@
 
 
 ### 👻 For fun
-- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions
-- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib
+- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions · [*Microbiology Resource Announcements, 2021*](https://doi.org/10.1128/MRA.00871-21)
+- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib · ggpubfigs paper, [*Microbiology Resource Announcements, 2021*](https://doi.org/10.1128/MRA.00871-21)
 - 👁️ [cyclops](https://github.com/JLSteenwyk/cyclops) - a focus app that blurs everything except the selected window
 - 📍 [whereami-shell](https://github.com/JLSteenwyk/whereami-shell) - shows which machine you're on in your shell prompt
 - 🌶️ [terminal-color-schemes](https://github.com/JLSteenwyk/terminal-color-schemes) - spice up your terminal aesthetic
