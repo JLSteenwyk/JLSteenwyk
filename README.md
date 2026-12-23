@@ -26,8 +26,8 @@
 
 
 ### 👻 For fun
-- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions · [*Microbiology Resource Announcements, 2021*](https://doi.org/10.1128/MRA.00871-21)
-- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib · ggpubfigs paper, [*Microbiology Resource Announcements, 2021*](https://doi.org/10.1128/MRA.00871-21)
+- 🌈 [ggpubfigs](https://github.com/JLSteenwyk/ggpubfigs) - colorblind-friendly color palettes and ggplot2 extensions · [*MRA, 2021*](https://doi.org/10.1128/MRA.00871-21)
+- 📊 [pypubfigs](https://github.com/JLSteenwyk/pypubfigs) - colorblind-friendly palettes and themes seaborn and matplotlib · ggpubfigs paper, [*MRA, 2021*](https://doi.org/10.1128/MRA.00871-21)
 - 👁️ [cyclops](https://github.com/JLSteenwyk/cyclops) - a focus app that blurs everything except the selected window
 - 📍 [whereami-shell](https://github.com/JLSteenwyk/whereami-shell) - shows which machine you're on in your shell prompt
 - 🌶️ [terminal-color-schemes](https://github.com/JLSteenwyk/terminal-color-schemes) - spice up your terminal aesthetic
