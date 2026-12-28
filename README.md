@@ -8,7 +8,7 @@
 - 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies · [*Bioinformatics, 2021*](https://doi.org/10.1093/bioinformatics/btab096)
 - 🧰 [BioKIT](https://github.com/JLSteenwyk/BioKIT) - process and analyze diverse types of sequence data · [*Genetics, 2022*](https://doi.org/10.1093/genetics/iyac079)
 - 🗂️ [GOKIT](https://github.com/JLSteenwyk/gokit) - GO enrichment analysis and plotting
-- 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - protein sequence clustering
+- 🧩 [ClustKIT](https://github.com/JLSteenwyk/clustkit) - protein sequence clustering · [*Preprints.org, 2026*](https://www.preprints.org/manuscript/202612.2907)
 - 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval · [*G3, 2021*](https://doi.org/10.1093/g3journal/jkab250)
 - 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from multi-copy gene families · [*PLOS Biology, 2022*](https://doi.org/10.1371/journal.pbio.3001827)
 - 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - orthogroup inference using hidden Markov models · [*bioRxiv, 2024*](https://doi.org/10.1101/2024.12.07.627370)
