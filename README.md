@@ -16,7 +16,7 @@
 - 🌳 [treeml](https://github.com/JLSteenwyk/treeml) - phylogeny-aware machine learning with scikit-learn estimators
 
 
-### ✨ AI agents
+### ✨ AI agents, skills, and more
 - 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
 - 🌸 [iris](https://github.com/JLSteenwyk/iris) - AI skills for creating scientific figures, illustrations, and graphical abstracts
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
