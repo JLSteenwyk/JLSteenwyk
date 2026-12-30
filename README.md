@@ -18,8 +18,6 @@
 - 🌸 [iris](https://github.com/JLSteenwyk/iris) - AI skills for creating scientific figures, illustrations, and graphical abstracts
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
 - 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
-- 📰 [biotech_business_weekly](https://github.com/JLSteenwyk/biotech_business_weekly) - automated scraping for biotech business news
-- 🧠 [bioai_newsletter](https://github.com/JLSteenwyk/bioai_newsletter) - automated scraping for news at the intersection of biology and AI
 - 🧪 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model based on nanochat
 - 🌳 [treeml](https://github.com/JLSteenwyk/treeml) - phylogeny-aware machine learning with scikit-learn estimators
 - 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
