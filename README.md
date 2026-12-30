@@ -2,7 +2,7 @@
 
 ## Active Projects
 
-### 🧬 Bio
+### 🧬 Bio and Bio-x-AI
 
 - ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics · [*PLOS Biology, 2020*](https://doi.org/10.1371/journal.pbio.3001007)
 - 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies · [*Bioinformatics, 2021*](https://doi.org/10.1093/bioinformatics/btab096)
@@ -12,15 +12,15 @@
 - 🎣 [orthofisher](https://github.com/JLSteenwyk/orthofisher) - targeted gene identification and retrieval · [*G3, 2021*](https://doi.org/10.1093/g3journal/jkab250)
 - 🪚 [orthosnap](https://github.com/JLSteenwyk/orthosnap) - single-copy ortholog identification from multi-copy gene families · [*PLOS Biology, 2022*](https://doi.org/10.1371/journal.pbio.3001827)
 - 🔎 [orthohmm](https://github.com/JLSteenwyk/orthohmm) - orthogroup inference using hidden Markov models · [*bioRxiv, 2024*](https://doi.org/10.1101/2024.12.07.627370)
+- 🧪 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model based on nanochat
+- 🌳 [treeml](https://github.com/JLSteenwyk/treeml) - phylogeny-aware machine learning with scikit-learn estimators
 
 
-### ✨ AI
+### ✨ AI agents
+- 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
 - 🌸 [iris](https://github.com/JLSteenwyk/iris) - AI skills for creating scientific figures, illustrations, and graphical abstracts
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
 - 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
-- 🧪 [plmtogo](https://github.com/JLSteenwyk/plmtogo) - a small protein language model based on nanochat
-- 🌳 [treeml](https://github.com/JLSteenwyk/treeml) - phylogeny-aware machine learning with scikit-learn estimators
-- 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
 
 
 ### 👻 For fun
