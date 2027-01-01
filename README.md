@@ -2,7 +2,7 @@
 
 ## Active Projects
 
-### 🧬 Bio and Bio-x-AI
+### 🧬 Bio
 
 - ✂️ [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) - an MSA-trimming algorithm for phylogenomics · [*PLOS Biology, 2020*](https://doi.org/10.1371/journal.pbio.3001007)
 - 🌿 [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) - process and analyze MSAs and phylogenies · [*Bioinformatics, 2021*](https://doi.org/10.1093/bioinformatics/btab096)
@@ -17,8 +17,8 @@
 
 
 ### ✨ AI agents, skills, and more
-- 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
 - 🌸 [iris](https://github.com/JLSteenwyk/iris) - AI skills for creating scientific figures, illustrations, and graphical abstracts
+- 🎨 [aura](https://github.com/JLSteenwyk/aura) - build brand boards, guidelines, and mockups 
 - ⛽ [sightglass](https://github.com/JLSteenwyk/sightglass) - menu bar app that shows you how much AI usage you have left
 - 🧬 [science-skills](https://github.com/JLSteenwyk/science-skills) - science-related AI skills for coding agents
 - 🎼 [capo](https://github.com/JLSteenwyk/capo) - a management system to turn multiple AI subscriptions into a team of agents
